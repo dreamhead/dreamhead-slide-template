@@ -1,0 +1,230 @@
+/* @theme course */
+@import 'default';
+
+section {
+  font-family: 'Noto Sans SC', 'Helvetica Neue', Arial, sans-serif;
+  color: #2d3748;
+}
+
+h1 {
+  color: #1a365d;
+}
+
+h2 {
+  color: #2b6cb0;
+}
+
+code {
+  background: #edf2f7;
+  border-radius: 4px;
+  padding: 2px 6px;
+}
+
+/* 代码块语法高亮 - 浅色背景 */
+section pre {
+  background: #f7fafc !important;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+section pre code {
+  background: transparent !important;
+  color: #2d3748 !important;
+  padding: 0;
+}
+
+section pre .hljs-tag { color: #2b6cb0 !important; }
+section pre .hljs-name { color: #9b2c2c !important; }
+section pre .hljs-attr { color: #2c7a7b !important; }
+section pre .hljs-string { color: #276749 !important; }
+section pre .hljs-keyword { color: #6b46c1 !important; }
+section pre .hljs-number { color: #c05621 !important; }
+section pre .hljs-comment { color: #a0aec0 !important; font-style: italic; }
+section pre .hljs-variable { color: #c05621 !important; }
+section pre .hljs-built_in { color: #9b2c2c !important; }
+section pre .hljs-title { color: #2b6cb0 !important; }
+section pre .hljs-meta { color: #c05621 !important; }
+section pre .hljs-attribute { color: #2c7a7b !important; }
+section pre .hljs-selector-tag { color: #6b46c1 !important; }
+
+.warn {
+  color: #c53030;
+  font-weight: bold;
+}
+
+.standalone-fact {
+  text-align: center;
+  margin: 3rem 0;
+}
+
+.standalone-fact > div:first-child {
+  display: inline-block;
+  padding: 2rem 3rem;
+  background: linear-gradient(135deg, #f7fafc 0%, #edf2f7 100%);
+  border-left: 8px solid #2b6cb0;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  font-size: 2.5em;
+  font-weight: 900;
+  color: #1a365d;
+  line-height: 1.2;
+}
+
+.standalone-fact > div:last-child {
+  font-size: 1.5em;
+  font-weight: 600;
+  color: #4a5568;
+  letter-spacing: 0.05em;
+  margin-top: 1rem;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100% !important;
+  display: table !important;
+  font-size: 0.85em;
+}
+
+thead {
+  background-color: #2b6cb0;
+  color: #ffffff;
+}
+
+th {
+  background-color: #2b6cb0;
+  color: #ffffff;
+  padding: 0.4em 0.6em;
+  font-size: 1.05em;
+}
+
+td {
+  padding: 0.4em 0.6em;
+  border-bottom: 1px solid #e2e8f0;
+  line-height: 1.4;
+}
+
+td:first-child, th:first-child {
+  text-align: center;
+  white-space: nowrap;
+}
+
+section.lead {
+  background-color: #1a365d;
+  color: #ffffff;
+  text-align: center;
+  justify-content: center;
+}
+
+section.lead h1 {
+  color: #ffffff;
+  font-size: 2.6em;
+  border-bottom: 3px solid #63b3ed;
+  padding-bottom: 0.3em;
+}
+
+section.lead h2 {
+  color: #bee3f8;
+  font-size: 1.4em;
+}
+
+/* 课程内容/模块概览页 */
+section.agenda {
+  padding: 0 2em 0 38% !important;
+  position: relative;
+}
+
+section.agenda::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 35%;
+  height: 100%;
+  background: #2b6cb0;
+}
+
+section.agenda > h1,
+section.agenda > h2 {
+  position: absolute;
+  left: 0;
+  width: 35%;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #ffffff;
+  text-align: center;
+  font-size: 1.6em;
+  border: none;
+}
+
+section.agenda > ul {
+  list-style: none !important;
+  margin: 0;
+  padding: 0 !important;
+}
+
+section.agenda > ul > li {
+  position: relative;
+  padding: 0.4em 0 0.4em 1.5em !important;
+  margin: 0 !important;
+  font-size: 1em;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+section.agenda > ul > li::before {
+  content: '';
+  position: absolute;
+  left: 0.2em;
+  top: 0.8em;
+  width: 0.5em;
+  height: 0.5em;
+  border-radius: 50%;
+  background: #2b6cb0;
+}
+
+section.agenda > ul > li > ul {
+  list-style: none !important;
+  margin: 0;
+  padding: 0 !important;
+}
+
+section.agenda > ul > li > ul > li {
+  position: relative;
+  padding: 0.2em 0 0.2em 1.5em !important;
+  margin: 0 !important;
+  font-size: 0.9em;
+  font-weight: 400;
+  line-height: 1.4;
+  color: #2b6cb0;
+}
+
+section.agenda > ul > li > ul > li::before {
+  content: '';
+  position: absolute;
+  left: 0.2em;
+  top: 0.65em;
+  width: 0.4em;
+  height: 0.4em;
+  border-radius: 50%;
+  background: #2b6cb0;
+  opacity: 0.5;
+}
+
+.center {
+  text-align: center;
+  margin: 1.5rem 0;
+}
+
+.center img {
+  max-width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+}
+
+.center .caption {
+  text-align: center;
+  font-size: 0.8em;
+  font-weight: 600;
+  color: #030303;
+  margin-top: 0.5rem;
+}
